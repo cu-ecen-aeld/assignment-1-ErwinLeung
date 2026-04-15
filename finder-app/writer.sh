@@ -27,4 +27,3 @@ if ! echo "$writestr" > "$writefile"; then
     exit 1
 fi
 
-# default exit 0
